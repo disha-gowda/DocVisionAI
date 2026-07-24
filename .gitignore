@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.db
+uploaded_docs/*
+!uploaded_docs/.gitkeep
+reports_pdf/*
+!reports_pdf/.gitkeep
+.venv/
+venv/
+.env
+*.pt
+.idea/
